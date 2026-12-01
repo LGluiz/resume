@@ -93,6 +93,12 @@
                   <span>linkedin.com/in/luiz-guiiherme-98a4b834b</span>
                 </a>
               </li>
+              <li>
+                <a href="https://github.com/LGluiz" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-brands fa-github"></i>
+                  <span>github.com/LGluiz</span>
+                </a>
+              </li>
             </ul>
           </div>
         </div>
@@ -120,10 +126,11 @@
             <p class="summary-text">
               Forte histórico no agronegócio (Barter, crédito rural com lastro em safra e CRM de campo com cooperativas
               como Coopercitrus), fintechs (KYC / biometria via Idwall, antecipação de recebíveis, pagamentos) e criador
-              de produtos digitais como <strong>Danilo Lanches</strong> (cardápio digital e gestão de pedidos em tempo
-              real), <strong>Black Market</strong> (micromercados autônomos com self-checkout), <strong>Smart
-                Ficha</strong> (plataforma fitness com IA), <strong>Jalu Controle</strong> (ERP de produção e custos) e
-              <strong>Minhas Finanças</strong> (controle financeiro pessoal offline-first).
+              de produtos digitais como <strong>Pix Fácil</strong> (gerador de cobranças Pix 100% offline com motor BR
+              Code em Dart), <strong>Danilo Lanches</strong> (cardápio digital e gestão de pedidos em tempo real),
+              <strong>Black Market</strong> (micromercados autônomos com self-checkout), <strong>Smart Ficha</strong>
+              (plataforma fitness com IA), <strong>Jalu Controle</strong> (ERP de produção e custos) e <strong>Minhas
+                Finanças</strong> (controle financeiro pessoal offline-first).
             </p>
           </section>
 
@@ -208,6 +215,51 @@
                 <span>Projetos Autorais & Empreendedorismo</span>
               </h3>
             </div>
+
+            <!-- PROJETO AUTORAL: PIX FÁCIL -->
+            <article class="job-card">
+              <div class="job-header">
+                <div>
+                  <h3 class="job-role">Arquiteto de Software & Criador</h3>
+                  <div class="job-company">
+                    <span class="company-name">Pix Fácil</span>
+                    <span class="company-dot">•</span>
+                    <span class="company-type">Cobranças Pix 100% Offline & Open Source</span>
+                  </div>
+                </div>
+                <div class="job-period">
+                  <span class="badge-time">Projeto Autoral • Open Source</span>
+                  <span class="job-location">Flutter & Mobile (Offline-First)</span>
+                </div>
+              </div>
+
+              <div class="project-headline">
+                <span class="project-tags">Flutter • Dart • BR Code (EMVCo / BCB) • SQLite Offline-First • MVVM • Testes
+                  Unitários</span>
+              </div>
+
+              <ul class="job-bullets">
+                <li>Desenvolvimento de aplicativo <strong>100% offline</strong> voltado a pequenos comerciantes,
+                  autônomos e prestadores de serviço para geração rápida de cobranças Pix com valor exato, sem taxas,
+                  sem dependência de internet e sem solicitar credenciais bancárias (com indicação explícita de
+                  conferência manual do recebimento no banco).</li>
+                <li><strong>Motor Pix 100% puro em Dart</strong>: montagem do payload <strong>BR Code estático</strong>
+                  conforme o padrão EMVCo / Banco Central, com sanitização ASCII, cálculo de <strong>CRC16-CCITT</strong>,
+                  validação estrutural completa antes da exibição do QR Code e aritmética financeira exclusiva em
+                  <strong>centavos inteiros (int)</strong> para eliminar erros de ponto flutuante.</li>
+                <li><strong>Offline-First com SQLite & MVVM</strong>: gerenciamento de múltiplas chaves Pix (CPF, CNPJ,
+                  telefone, e-mail e aleatória com máscaras e validação matemática real), catálogo opcional de produtos
+                  e <strong>histórico imutável</strong>; arquitetura desacoplada com ChangeNotifier e ListenableBuilder
+                  (zero setState), modais adaptativos (celular e tablet) e temas Claro, Escuro e Automático.</li>
+                <li><strong>Testes unitários automatizados</strong> cobrindo o vetor oficial de CRC16 do Banco Central,
+                  cálculos financeiros em centavos, persistência em SQLite em memória e regras de negócio.</li>
+              </ul>
+
+              <div class="project-links">
+                <a href="https://github.com/LGluiz/pix_facil" target="_blank" rel="noopener noreferrer"><i
+                    class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </article>
 
             <!-- PROJETO PARA CLIENTE: DANILO LANCHES -->
             <article class="job-card">
@@ -436,6 +488,7 @@
                 <span class="tag-tech highlight">Offline-First Sync</span>
                 <span class="tag-tech">Clean Architecture</span>
                 <span class="tag-tech">ChangeNotifier / Provider</span>
+                <span class="tag-tech">Testes Unitários</span>
                 <span class="tag-tech">Design Systems</span>
                 <span class="tag-tech">Modularização</span>
               </div>
